@@ -62,12 +62,17 @@
 
 ---
 
-## 🏆 Top Contributed Repo
+## 🏆 Top Contributed Repositories
 
-- 🎓 **University Website Clone**
-- 🛒 **Amazon Clone**
-- 🛍 **Flipkart Clone**
-- ❌⭕ **Tic Tac Toe Game (JavaScript)**
+🎉 **Festiva AI – Celebration Planning Assistant**
+
+🏡 **Heavenly Real Estate**
+
+🏥 **Hospital Management System**
+
+🍔 **Food Delivery Web App**
+
+🛍️ **Modern E-Commerce Store**
 
 <p align="center">
   <img src="https://github.com/pappuravidas47/pappuravidas47/blob/main/robot.svg" width="220" />
